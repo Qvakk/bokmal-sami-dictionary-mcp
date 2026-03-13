@@ -21,6 +21,13 @@ pip install -e .
 bokmal-samisk-mcp
 ```
 
+### Or with Docker
+
+```bash
+docker build -t bokmal-samisk-mcp .
+docker run -p 8000:8000 bokmal-samisk-mcp
+```
+
 ## Tools
 
 | Tool | Description |
