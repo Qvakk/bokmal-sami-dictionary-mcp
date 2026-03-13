@@ -7,7 +7,7 @@ MCP server for translating between Norwegian Bokmål and Samisk languages (North
 ```bash
 
 # Clone and run
-git clone https://github.com/yourusername/bokmal-samisk-mcp.git
+git clone https://github.com/qvakk/bokmal-samisk-mcp.git
 cd bokmal-samisk-mcp
 uv run bokmal-samisk-mcp
 ```
