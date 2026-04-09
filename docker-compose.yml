@@ -1,0 +1,16 @@
+services:
+  bokmal-samisk-mcp:
+    build: .
+    container_name: bokmal-samisk-mcp
+    restart: unless-stopped
+    ports:
+      - "9000:8000"
+    environment:
+      - MCP_HOST=0.0.0.0
+      - MCP_PORT=8000
+    healthcheck:
+      test: ["CMD", "python", "-c", "import http.client; conn = http.client.HTTPConnection('localhost', 8000); conn.request('GET', '/health'); exit(0 if conn.getresponse().status == 200 else 1)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
